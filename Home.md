@@ -1,6 +1,6 @@
-#Welcome to the single_surname_family_lines#
+# Welcome to the single_surname_family_lines project wiki #
 
-##Background##
+## Background ##
 
 My surname is restricted to two locations in the UK. But when you go beyond the start of official records and rely on patchy church records or other sources you suddenly have 50 people with the same name born around the same time.
 
